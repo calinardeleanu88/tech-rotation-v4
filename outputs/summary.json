@@ -1,17 +1,17 @@
 {
   "period_start": "2012-05-21",
-  "period_end": "2026-11-23",
-  "cagr": 0.12899342678922343,
-  "maxdd": -0.30921188886155093,
-  "vol": 0.14799355448255197,
-  "sharpe": 0.8955849413289141,
-  "sortino": 1.1171637973243207,
-  "turnover_annual": 5.81337063483606,
-  "avg_def_weight": 0.7634065966684916,
-  "avg_risk_weight": 0.23659340333150836,
+  "period_end": "2026-11-24",
+  "cagr": 0.13010903261756224,
+  "maxdd": -0.3092116779072096,
+  "vol": 0.14802057055355197,
+  "sharpe": 0.9020660591579742,
+  "sortino": 1.1254539652796236,
+  "turnover_annual": 5.811777929279818,
+  "avg_def_weight": 0.7634714167789934,
+  "avg_risk_weight": 0.23652858322100656,
   "churn_flags": 932,
   "infra_enabled": true,
   "used_stooq_vrt": false,
-  "stooq_vrt_error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=vrt.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7b8611115590>, 'Connection to stooq.com timed out. (connect timeout=30)'))",
-  "latest_date": "2026-11-23"
+  "stooq_vrt_error": "404 Client Error: Not Found for url: https://stooq.com/q/d/l/?s=vrt.us&i=d",
+  "latest_date": "2026-11-24"
 }
