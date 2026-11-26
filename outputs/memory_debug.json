@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-24",
+  "date": "2026-11-25",
   "mem_trend_ok": false,
   "mem_rs_ok": false,
   "mem_mom_ok": false,
   "mem_shock": true,
   "mem_weight_cap_base": 0.0,
-  "mem_rs_value": -0.1985888070867302,
-  "mem_roc_3m": -0.3846335452491825
+  "mem_rs_value": -0.18627950787360004,
+  "mem_roc_3m": -0.4000622126517611
 }
