@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "risk_budget": 0.0,
   "eligible": {
     "platforms": [],
@@ -9,7 +9,7 @@
     "infra": []
   },
   "state_counts_on": {
-    "MSFT": 16,
+    "MSFT": 15,
     "GOOGL": 0,
     "META": 0,
     "NVDA": 0,
