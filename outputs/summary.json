@@ -1,17 +1,17 @@
 {
   "period_start": "2012-05-21",
-  "period_end": "2026-12-11",
-  "cagr": 0.12873557326966267,
-  "maxdd": -0.3092118346997257,
-  "vol": 0.1478755803446987,
-  "sharpe": 0.8944971185168253,
-  "sortino": 1.1167066319062957,
-  "turnover_annual": 5.79246972520153,
-  "avg_def_weight": 0.7642464967895484,
-  "avg_risk_weight": 0.23575350321045163,
+  "period_end": "2026-12-14",
+  "cagr": 0.1285563703096968,
+  "maxdd": -0.30921152798982177,
+  "vol": 0.1478561632760962,
+  "sharpe": 0.8937574945994431,
+  "sortino": 1.11585277534004,
+  "turnover_annual": 5.7908882872185,
+  "avg_def_weight": 0.7643108575602856,
+  "avg_risk_weight": 0.2356891424397144,
   "churn_flags": 933,
   "infra_enabled": true,
   "used_stooq_vrt": false,
   "stooq_vrt_error": "404 Client Error: Not Found for url: https://stooq.com/q/d/l/?s=vrt.us&i=d",
-  "latest_date": "2026-12-11"
+  "latest_date": "2026-12-14"
 }
