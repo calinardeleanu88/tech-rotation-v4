@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "risk_budget": 0.0,
   "eligible": {
     "platforms": [
@@ -7,17 +7,19 @@
     ],
     "ai_semis": [],
     "equip": [],
-    "memory": [],
+    "memory": [
+      "MU"
+    ],
     "infra": []
   },
   "state_counts_on": {
-    "MSFT": 9,
+    "MSFT": 8,
     "GOOGL": 0,
-    "META": 5,
+    "META": 6,
     "NVDA": 0,
     "AMD": 0,
     "KLAC": 0,
-    "MU": 0,
+    "MU": 1,
     "WDC": 0,
     "STX": 0,
     "VRT": 0
