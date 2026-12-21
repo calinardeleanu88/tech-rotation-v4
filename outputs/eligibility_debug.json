@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "risk_budget": 0.0,
+  "date": "2026-12-21",
+  "risk_budget": 0.5,
   "eligible": {
     "platforms": [
       "META"
@@ -13,13 +13,13 @@
     "infra": []
   },
   "state_counts_on": {
-    "MSFT": 8,
+    "MSFT": 7,
     "GOOGL": 0,
-    "META": 6,
+    "META": 7,
     "NVDA": 0,
     "AMD": 0,
     "KLAC": 0,
-    "MU": 1,
+    "MU": 2,
     "WDC": 0,
     "STX": 0,
     "VRT": 0

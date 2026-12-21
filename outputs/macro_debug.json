@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-18",
-  "risk_budget": 0.0,
+  "date": "2026-12-21",
+  "risk_budget": 0.5,
   "qqq_gate": false,
-  "spy_gate": false,
+  "spy_gate": true,
   "emergency_today": false,
   "traded_today": false
 }
