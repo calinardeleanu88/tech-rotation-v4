@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "risk_budget": 0.5,
+  "date": "2026-12-28",
+  "risk_budget": 1.0,
   "eligible": {
     "platforms": [
       "META"
@@ -9,17 +9,15 @@
       "AMD"
     ],
     "equip": [],
-    "memory": [
-      "MU"
-    ],
+    "memory": [],
     "infra": []
   },
   "state_counts_on": {
-    "MSFT": 4,
+    "MSFT": 3,
     "GOOGL": 0,
-    "META": 10,
+    "META": 11,
     "NVDA": 0,
-    "AMD": 1,
+    "AMD": 2,
     "KLAC": 0,
     "MU": 5,
     "WDC": 0,
